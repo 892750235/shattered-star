@@ -1,21 +1,67 @@
 {
   "railgun": {
-    "files": ["railgun_01.wav", "railgun_02.wav", "railgun_03.wav", "railgun_04.wav"],
-    "gain": 0.24,
-    "minGap": 0.045,
-    "jitter": 0.045,
-    "highpassHz": 110,
-    "maxDuration": 0.14,
+    "files": [
+      "ss_railgun_v1.mp3"
+    ],
+    "gain": 0.215,
+    "minGap": 0.06,
+    "jitter": 0.028,
+    "highpassHz": 80,
     "trimSilence": true,
     "dry": true
   },
-  "hit": {
-    "files": ["hit_01.wav", "hit_02.wav"],
-    "gain": 0.21,
-    "minGap": 0.038,
-    "jitter": 0.055,
-    "highpassHz": 130,
-    "maxDuration": 0.095,
+  "enemy_kill": {
+    "files": [
+      "ss_enemy_kill_v1.mp3"
+    ],
+    "gain": 0.185,
+    "minGap": 0.075,
+    "jitter": 0.05,
+    "highpassHz": 70,
+    "trimSilence": true,
+    "dry": true
+  },
+  "crit": {
+    "files": [
+      "ss_crit_v1.mp3"
+    ],
+    "gain": 0.25,
+    "minGap": 0.055,
+    "jitter": 0.025,
+    "highpassHz": 95,
+    "trimSilence": true,
+    "dry": true
+  },
+  "perfect_dodge": {
+    "files": [
+      "ss_perfect_dodge_v1.mp3"
+    ],
+    "gain": 0.3,
+    "minGap": 0.18,
+    "jitter": 0.01,
+    "highpassHz": 80,
+    "trimSilence": true,
+    "dry": true
+  },
+  "parry": {
+    "files": [
+      "ss_parry_v1.mp3"
+    ],
+    "gain": 0.31,
+    "minGap": 0.11,
+    "jitter": 0.015,
+    "highpassHz": 75,
+    "trimSilence": true,
+    "dry": true
+  },
+  "boss_break": {
+    "files": [
+      "ss_boss_break_v1.mp3"
+    ],
+    "gain": 0.44,
+    "minGap": 0.28,
+    "jitter": 0.008,
+    "highpassHz": 35,
     "trimSilence": true,
     "dry": true
   }

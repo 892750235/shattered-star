@@ -5,19 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>碎星幸存者 2.0 · REMASTERED (WebGL2)</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23070b12'/%3E%3Cpath d='M16 3 L23 18 L28 24 L20 22 L16 28 L12 22 L4 24 L9 18 Z' fill='%234fd4eb' stroke='%2305080e' stroke-width='1.5'/%3E%3Crect x='14' y='10' width='4' height='7' rx='1' fill='%23fff7db'/%3E%3Crect x='13' y='23' width='2' height='4' fill='%23f7a436'/%3E%3Crect x='17' y='23' width='2' height='4' fill='%23f7a436'/%3E%3C/svg%3E" />
-  <script type="module" crossorigin src="./assets/index-ta19hK16.js"></script>
+  <script type="module" crossorigin src="./assets/index-Dtz1bvgu.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/names-BEHdZJ4e.js">
   <link rel="modulepreload" crossorigin href="./assets/pixi-core-CSIM6wy4.js">
-  <link rel="modulepreload" crossorigin href="./assets/dock-DYycC5bA.js">
-  <link rel="modulepreload" crossorigin href="./assets/game-data-sxSEVdP1.js">
-  <link rel="modulepreload" crossorigin href="./assets/meta-D3xpk1bI.js">
-  <link rel="modulepreload" crossorigin href="./assets/warden-DwPb2heK.js">
-  <link rel="modulepreload" crossorigin href="./assets/getPo2TextureFromSource-B-iqK2Cj.js">
-  <link rel="modulepreload" crossorigin href="./assets/game-effects-D3aVKW9C.js">
-  <link rel="modulepreload" crossorigin href="./assets/victory-D1c4kPL7.js">
-  <link rel="modulepreload" crossorigin href="./assets/game-ui-DWVWeR5h.js">
+  <link rel="modulepreload" crossorigin href="./assets/game-data-DUtAaMbA.js">
+  <link rel="modulepreload" crossorigin href="./assets/supply-C2RFnEVt.js">
+  <link rel="modulepreload" crossorigin href="./assets/warden-BmYzH2lG.js">
+  <link rel="modulepreload" crossorigin href="./assets/getPo2TextureFromSource-F-ta2I8Q.js">
+  <link rel="modulepreload" crossorigin href="./assets/game-effects-CkhCMJdP.js">
+  <link rel="modulepreload" crossorigin href="./assets/victory-Cwxgmm0u.js">
+  <link rel="modulepreload" crossorigin href="./assets/game-ui-DKwBerVl.js">
   <link rel="stylesheet" crossorigin href="./assets/victory-BoMqHETM.css">
-  <link rel="stylesheet" crossorigin href="./assets/index-DX8pL5B_.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-uOPFpsEi.css">
 </head>
 <body>
   <div id="app">
@@ -152,7 +151,7 @@
 
           <div class="hangar-top-right">
             <div class="hangar-meta-box">
-              <div class="meta-cores-badge" id="title-cores">✦ 0 星核蓝图</div>
+              <div class="meta-cores-badge" id="title-cores">✦ 30 星核蓝图</div>
               <div class="meta-record" id="title-record">战绩：0 场 · 最高第 0 波</div>
             </div>
             <nav class="hangar-nav" aria-label="星港功能入口">
@@ -172,7 +171,6 @@
               <span class="dossier-medal" id="hangar-ship-medal" hidden></span>
             </div>
             <h2 class="dossier-name" id="hangar-ship-name">回响先锋</h2>
-            <div class="dossier-lock-banner" id="hangar-ship-lock" hidden></div>
             <p class="dossier-desc" id="hangar-ship-desc"></p>
 
             <div class="dossier-stats">
@@ -263,7 +261,6 @@
           <div class="shop-wallet">
             <span class="cores-big" id="tech-cores">✦ 0 星核蓝图</span>
             <button type="button" id="btn-tech-refund" class="btn-secondary">一键洗点返还</button>
-            <button type="button" id="btn-tech-launch" class="cta-primary" hidden>立即再战</button>
             <button type="button" id="btn-tech-close" class="cta-primary">返回机库</button>
           </div>
         </header>
@@ -272,7 +269,7 @@
         <div class="tech-grid" id="tech-grid"></div>
         <div class="shop-section-title" style="margin-top:16px">
           <span>荣誉成就 · 达成后自动领奖</span>
-          <small id="ach-progress">0 / 15</small>
+          <small id="ach-progress">0 / 8</small>
         </div>
         <div class="ach-grid" id="ach-grid"></div>
         <div class="shop-section-title" style="margin-top:16px">
@@ -297,12 +294,12 @@
           </div>
         </header>
         <div class="codex-tabs" id="codex-tabs">
-          <button type="button" class="codex-tab active" data-tab="weapons">武器进化 (12)</button>
-          <button type="button" class="codex-tab" data-tab="fusion">状态反应 (4)</button>
+          <button type="button" class="codex-tab active" data-tab="weapons">武器与红阶进化 (8)</button>
+          <button type="button" class="codex-tab" data-tab="fusion">武器融合</button>
           <button type="button" class="codex-tab" data-tab="sets">套装羁绊</button>
-          <button type="button" class="codex-tab" data-tab="mods">火控总线 (10)</button>
+          <button type="button" class="codex-tab" data-tab="mods">武器改装芯片 (10)</button>
           <button type="button" class="codex-tab" data-tab="doctrines">战术纲领 (10)</button>
-          <button type="button" class="codex-tab" data-tab="items">奇物与组件 (26)</button>
+          <button type="button" class="codex-tab" data-tab="items">奇物与组件 (23)</button>
           <button type="button" class="codex-tab" data-tab="contracts">禁忌契约</button>
           <button type="button" class="codex-tab" data-tab="elites">精英词缀 (4)</button>
         </div>
@@ -375,18 +372,15 @@
             <div class="shop-offers" id="shop-offers"></div>
             <div class="market-label rack-label">
               <div class="rack-heading">
-                <h3 id="shop-rack-title">武器硬点</h3>
-                <button type="button" id="btn-routes" aria-haspopup="dialog">状态反应调校</button>
+                <h3 id="shop-rack-title">武器挂载</h3>
+                <button type="button" id="btn-routes" aria-haspopup="dialog">融合调校</button>
               </div>
               <div id="shop-synergies"></div>
             </div>
             <div class="shop-rack" id="shop-rack"></div>
-            <div class="shop-buses" id="shop-buses" hidden></div>
             <div class="shop-rack-bar" id="shop-rack-bar" hidden>
               <div id="shop-selected-info"></div>
               <div class="rack-bar-btns">
-                <button type="button" id="btn-evo-weapon" hidden>✦ 选择进化</button>
-                <button type="button" id="btn-swap-weapon" hidden>⇄ 换位</button>
                 <button type="button" id="btn-merge-weapon" hidden></button>
                 <button type="button" id="btn-sell-weapon"></button>
               </div>
@@ -410,40 +404,20 @@
         <button id="course-back" type="button">返回整备 <kbd>Esc</kbd></button>
       </dialog>
       <dialog id="route-dialog" aria-labelledby="route-title">
-        <header><div><small>REACTION LAB &amp; SPECIALIZATION</small><h3 id="route-title">状态反应与专精调校</h3></div>
+        <header><div><small>FUSION LAB</small><h3 id="route-title">融合调校</h3></div>
           <button type="button" id="route-close">返回黑市 <kbd>Esc</kbd></button>
         </header>
-        <div id="route-cores"></div>
         <div id="route-tabs"></div>
         <div id="route-detail"></div>
         <p id="route-message" role="status"></p>
-        <div id="route-bias"></div>
-        <button type="button" id="btn-wish" hidden></button>
+        <button type="button" id="btn-wish"></button>
       </dialog>
       <div id="evolution-signal" role="status" hidden></div>
-      <dialog id="evo-dialog" aria-labelledby="evo-title">
-        <header class="evo-head">
-          <div class="evo-head-left">
-            <span id="evo-icon" class="evo-icon"></span>
-            <div>
-              <small id="evo-kicker">WEAPON EVOLUTION // 紫阶原型 · 红阶觉醒</small>
-              <h3 id="evo-title" tabindex="-1">选择武器进化路线</h3>
-            </div>
-          </div>
-          <div class="evo-head-right">
-            <span id="evo-status-pill" class="evo-status-pill"></span>
-            <button type="button" id="evo-close" class="evo-close-btn">暂不选择 <kbd>Esc</kbd></button>
-          </div>
-        </header>
-        <div id="evo-cards" class="evo-cards"></div>
-        <footer id="evo-footer" class="evo-footer"></footer>
-      </dialog>
       <dialog id="doctrine-pick" aria-labelledby="doctrine-title">
         <div class="doctrine-kicker">TACTICAL DOCTRINE</div>
         <h3 id="doctrine-title" tabindex="-1" autofocus>选择战术纲领</h3>
         <p>免费选择一项，本局持续生效</p>
         <div id="doctrine-cards"></div>
-        <button type="button" id="btn-doctrine-reroll" class="btn-doctrine-reroll" hidden></button>
       </dialog>
     </section>
 
@@ -457,14 +431,12 @@
         </header>
         <section id="victory-showcase" class="victory-showcase" hidden aria-label="通关胜利演出"></section>
         <div class="modal-stats" id="modal-stats"></div>
-        <div class="modal-rewards-strip" id="modal-rewards-strip" hidden></div>
         <div class="report-content">
           <div class="modal-build-card" id="modal-build-card" hidden></div>
           <div class="modal-dps" id="modal-dps"></div>
         </div>
         <div class="modal-actions">
           <button type="button" id="btn-modal-endless" class="btn-endless" hidden>深入无尽模式 →</button>
-          <button type="button" id="btn-modal-tech" class="btn-upgrade-cta" hidden>✦ 立刻强化</button>
           <button type="button" id="btn-modal-primary" class="cta-primary">继续出击</button>
           <button type="button" id="btn-modal-export" class="btn-secondary" hidden>📷 保存战报图</button>
           <button type="button" id="btn-modal-settings" class="btn-secondary">⚙ 设置</button>
