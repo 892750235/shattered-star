@@ -1,0 +1,22 @@
+{
+  "railgun": {
+    "files": ["railgun_01.wav", "railgun_02.wav", "railgun_03.wav", "railgun_04.wav"],
+    "gain": 0.24,
+    "minGap": 0.045,
+    "jitter": 0.045,
+    "highpassHz": 110,
+    "maxDuration": 0.14,
+    "trimSilence": true,
+    "dry": true
+  },
+  "hit": {
+    "files": ["hit_01.wav", "hit_02.wav"],
+    "gain": 0.21,
+    "minGap": 0.038,
+    "jitter": 0.055,
+    "highpassHz": 130,
+    "maxDuration": 0.095,
+    "trimSilence": true,
+    "dry": true
+  }
+}
